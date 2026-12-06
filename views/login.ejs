@@ -1,0 +1,43 @@
+<%- include('partials/head', { titulo: 'Ingresar' }) %>
+<%- include('partials/navbar', { activo: 'login' }) %>
+
+<main class="flex flex-1 items-center justify-center px-4 py-16 bg-gradient-to-br from-slate-100 to-blue-50">
+  <div class="w-full max-w-md rounded-2xl bg-white p-8 shadow-lg ring-1 ring-slate-200">
+    <div class="text-center">
+      <span class="mx-auto grid place-items-center size-12 rounded-xl bg-blue-600 text-white">
+        <svg class="size-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M8 20h8M12 16v4"/></svg>
+      </span>
+      <h1 class="mt-4 text-2xl font-bold">Bienvenido de nuevo</h1>
+      <p class="mt-1 text-sm text-slate-500">Ingresa para ver el estado de tus reparaciones.</p>
+    </div>
+
+    <form method="post" action="/login" class="mt-8 space-y-5">
+      <div>
+        <label for="email" class="block text-sm font-medium">Correo electrónico</label>
+        <input id="email" name="email" type="email" required autocomplete="email"
+               class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none">
+      </div>
+      <div>
+        <div class="flex items-center justify-between">
+          <label for="password" class="block text-sm font-medium">Contraseña</label>
+          <a href="#" class="text-xs text-blue-600 hover:underline">¿Olvidaste tu contraseña?</a>
+        </div>
+        <input id="password" name="password" type="password" required autocomplete="current-password"
+               class="mt-1 w-full rounded-lg border border-slate-300 px-3 py-2 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none">
+      </div>
+      <label class="flex items-center gap-2 text-sm text-slate-600">
+        <input type="checkbox" name="recordar" class="size-4 rounded border-slate-300 accent-blue-600">
+        Recordarme
+      </label>
+      <button type="submit" class="w-full rounded-lg bg-blue-600 py-3 font-semibold text-white hover:bg-blue-500 transition">
+        Ingresar
+      </button>
+    </form>
+
+    <p class="mt-6 text-center text-sm text-slate-500">
+      ¿No tienes cuenta? <a href="/contactos" class="font-medium text-blue-600 hover:underline">Contáctanos</a>
+    </p>
+  </div>
+</main>
+
+<%- include('partials/footer') %>
