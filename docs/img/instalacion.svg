@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="470" viewBox="0 0 820 470" font-family="Consolas, 'Courier New', monospace" font-size="15">
+  <rect width="820" height="470" rx="12" fill="#0f172a"/>
+  <rect width="820" height="38" rx="12" fill="#1e293b"/>
+  <rect y="26" width="820" height="12" fill="#1e293b"/>
+  <circle cx="22" cy="19" r="6" fill="#ef4444"/><circle cx="42" cy="19" r="6" fill="#f59e0b"/><circle cx="62" cy="19" r="6" fill="#22c55e"/>
+  <text x="410" y="24" fill="#94a3b8" font-size="13" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif">Terminal — crear el proyecto desde cero</text>
+
+  <g fill="#e2e8f0">
+    <text x="24" y="74" fill="#64748b"># 1) Crear la carpeta y entrar</text>
+    <text x="24" y="98"><tspan fill="#22c55e">$</tspan> mkdir pagina-web &amp;&amp; cd pagina-web</text>
+
+    <text x="24" y="134" fill="#64748b"># 2) Crear package.json</text>
+    <text x="24" y="158"><tspan fill="#22c55e">$</tspan> npm init --yes</text>
+    <text x="24" y="180" fill="#94a3b8">Wrote to ./pagina-web/package.json</text>
+
+    <text x="24" y="216" fill="#64748b"># 3) Instalar Express y EJS</text>
+    <text x="24" y="240"><tspan fill="#22c55e">$</tspan> npm install express ejs</text>
+    <text x="24" y="262" fill="#94a3b8">added 70 packages in 3s</text>
+
+    <text x="24" y="298" fill="#64748b"># 4) Agregar en package.json → "scripts": { "dev": "node src/index.js" }</text>
+
+    <text x="24" y="334" fill="#64748b"># 5) Levantar el servidor</text>
+    <text x="24" y="358"><tspan fill="#22c55e">$</tspan> npm run dev</text>
+    <text x="24" y="380" fill="#94a3b8">&gt; pagina-web@1.0.0 dev</text>
+    <text x="24" y="402" fill="#94a3b8">&gt; node src/index.js</text>
+    <text x="24" y="424" fill="#38bdf8">Servidor iniciado en http://127.0.0.1:3000</text>
+    <rect x="24" y="436" width="9" height="17" fill="#e2e8f0"/>
+  </g>
+</svg>

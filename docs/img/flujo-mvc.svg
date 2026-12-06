@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="230" viewBox="0 0 880 230" font-family="Segoe UI, Arial, sans-serif">
+  <defs>
+    <marker id="f" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0 L10 5 L0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+  <rect width="880" height="230" rx="12" fill="#f8fafc"/>
+  <text x="440" y="34" text-anchor="middle" font-size="17" font-weight="700" fill="#0f172a">¿Qué pasa cuando visitas /productos?</text>
+
+  <g font-size="14" text-anchor="middle">
+    <rect x="20" y="64" width="170" height="92" rx="10" fill="#fff" stroke="#cbd5e1"/>
+    <text x="105" y="96" font-weight="700" fill="#0f172a">src/index.js</text>
+    <text x="105" y="120" fill="#475569">arranca el servidor</text>
+    <text x="105" y="140" fill="#475569">y registra rutas</text>
+
+    <rect x="240" y="64" width="170" height="92" rx="10" fill="#fff" stroke="#cbd5e1"/>
+    <text x="325" y="96" font-weight="700" fill="#0f172a">routes/index.js</text>
+    <text x="325" y="120" fill="#475569">¿qué URL?</text>
+    <text x="325" y="140" fill="#2563eb" font-family="Consolas, monospace" font-size="13">GET /productos</text>
+
+    <rect x="460" y="64" width="190" height="92" rx="10" fill="#fff" stroke="#cbd5e1"/>
+    <text x="555" y="96" font-weight="700" fill="#0f172a">pagina.controller.js</text>
+    <text x="555" y="120" fill="#475569">¿qué vista mostrar?</text>
+    <text x="555" y="140" fill="#2563eb" font-family="Consolas, monospace" font-size="13">vistaProductos()</text>
+
+    <rect x="700" y="64" width="160" height="92" rx="10" fill="#2563eb"/>
+    <text x="780" y="96" font-weight="700" fill="#fff">views/*.ejs</text>
+    <text x="780" y="120" fill="#dbeafe">genera el HTML</text>
+    <text x="780" y="140" fill="#dbeafe" font-family="Consolas, monospace" font-size="13">productos.ejs</text>
+  </g>
+
+  <g stroke="#64748b" stroke-width="2" marker-end="url(#f)">
+    <line x1="192" y1="110" x2="236" y2="110"/>
+    <line x1="412" y1="110" x2="456" y2="110"/>
+    <line x1="652" y1="110" x2="696" y2="110"/>
+  </g>
+
+  <g font-size="13" fill="#64748b" text-anchor="middle">
+    <text x="105" y="186">arranca</text>
+    <text x="325" y="186">ruta</text>
+    <text x="555" y="186">controlador</text>
+    <text x="780" y="186">vista</text>
+  </g>
+  <text x="440" y="214" text-anchor="middle" font-size="12" fill="#94a3b8">Tip: en VS Code, Ctrl + clic sobre un require o función te lleva a su archivo.</text>
+</svg>
